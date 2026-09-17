@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://github.com/Birchove">
     <!-- Typing 动画已更新为你最新的状态和关键词 -->
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=CS+Sophomore+@+SEU;Looking+for+Internships;Coding+in+Python+%26+C%2B%2B;Exploring+AI+Workflows" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=CS+Junior+@+SEU;Looking+for+Internships;Coding+in+Python+%26+C%2B%2B;Exploring+AI+Workflows" alt="Typing SVG" />
   </a>
 </p>
 
