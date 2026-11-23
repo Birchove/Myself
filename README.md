@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Birchove</h1>
-<h3 align="center">CS Sophomore | Algorithms | Internship Seeker | AI Explorer</h3>
+<h3 align="center">CS Junior | Algorithms | Internship Seeker | AI Explorer</h3>
 
 <p align="center">
   <a href="https://github.com/Birchove">
